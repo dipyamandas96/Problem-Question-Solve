@@ -353,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1030-matrix-cells-in-distance-order](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1030-matrix-cells-in-distance-order) |
 | [1037-valid-boomerang](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1037-valid-boomerang) |
 | [1140-stone-game-ii](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1201-ugly-number-iii) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1266-minimum-time-visiting-all-points](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1266-minimum-time-visiting-all-points) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -1538,6 +1539,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0713-subarray-product-less-than-k](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0713-subarray-product-less-than-k) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [1201-ugly-number-iii](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/papaicr7/Problem-Question-Solve/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -1731,6 +1733,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0204-count-primes](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0258-add-digits) |
 | [0858-mirror-reflection](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0858-mirror-reflection) |
+| [1201-ugly-number-iii](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1201-ugly-number-iii) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -1833,12 +1836,14 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0149-max-points-on-a-line) |
 | [0365-water-and-jug-problem](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0365-water-and-jug-problem) |
+| [1201-ugly-number-iii](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0149-max-points-on-a-line) |
 | [0365-water-and-jug-problem](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0365-water-and-jug-problem) |
 | [0858-mirror-reflection](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0858-mirror-reflection) |
+| [1201-ugly-number-iii](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1201-ugly-number-iii) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -2022,6 +2027,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0458-poor-pigs](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0458-poor-pigs) |
+| [1201-ugly-number-iii](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -2120,6 +2126,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0858-mirror-reflection](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0858-mirror-reflection) |
+| [1201-ugly-number-iii](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1201-ugly-number-iii) |
 ## Rejection Sampling
 |  |
 | ------- |
@@ -2168,4 +2175,8 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0470-implement-rand10-using-rand7](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0470-implement-rand10-using-rand7) |
 | [0837-new-21-game](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0837-new-21-game) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
