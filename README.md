@@ -230,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3524-find-x-value-of-array-i) |
 | [3660-jump-game-ix](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3660-jump-game-ix) |
 | [3665-twisted-mirror-path-count](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3665-twisted-mirror-path-count) |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3348-smallest-divisible-digit-product-ii](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3360-stone-removal-game](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -902,6 +904,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3331-find-subtree-sizes-after-changes](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3483-unique-3-digit-even-numbers) |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
@@ -1247,6 +1250,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3483-unique-3-digit-even-numbers) |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -1488,6 +1492,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/papaicr7/Problem-Question-Solve/tree/master/1882-process-tasks-using-servers) |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3318-find-x-sum-of-all-k-long-subarrays-i) |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3691-maximum-total-subarray-value-ii](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3691-maximum-total-subarray-value-ii) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Simulation
@@ -1682,6 +1687,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3364-minimum-positive-sum-subarray](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3795-minimum-subarray-length-with-distinct-sum-at-least-k](https://github.com/papaicr7/Problem-Question-Solve/tree/master/3795-minimum-subarray-length-with-distinct-sum-at-least-k) |
 ## Bit Manipulation
 |  |
