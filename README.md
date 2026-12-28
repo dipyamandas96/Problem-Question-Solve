@@ -882,6 +882,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0554-brick-wall](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0554-brick-wall) |
 | [0560-subarray-sum-equals-k](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0567-permutation-in-string) |
+| [0575-distribute-candies](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0575-distribute-candies) |
 | [0594-longest-harmonious-subsequence](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0594-longest-harmonious-subsequence) |
 | [0621-task-scheduler](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0621-task-scheduler) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
@@ -1175,6 +1176,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0554-brick-wall](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0554-brick-wall) |
 | [0560-subarray-sum-equals-k](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0561-array-partition) |
+| [0575-distribute-candies](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0575-distribute-candies) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0594-longest-harmonious-subsequence](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0594-longest-harmonious-subsequence) |
 | [0611-valid-triangle-number](https://github.com/papaicr7/Problem-Question-Solve/tree/master/0611-valid-triangle-number) |
